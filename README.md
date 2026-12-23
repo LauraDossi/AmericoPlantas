@@ -6,6 +6,7 @@ O sistema foi desenvolvido para a loja Américo Plantas Medicinais, em conjunto 
 - Laura Dossi (www.linkedin.com/in/lauradossi)
 - Maria Clara (https://www.linkedin.com/in/maria-clara-souza-9861ba364)
 - Mylene Brito (http://linkedin.com/in/mylene-brito)
+- Professor Romário (romario.devsantos@gmail.com)
 
 # Ferramentas utilizadas:
 - Java Swing
